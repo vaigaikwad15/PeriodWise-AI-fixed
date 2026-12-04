@@ -822,7 +822,42 @@
         /* =====================================================
            RESPONSIVE - TABLET
         ===================================================== */
+/* DESKTOP PROFESSIONAL LAYOUT */
+@media (min-width: 1101px) {
 
+    .hero-title {
+        font-size: 82px;
+    }
+
+    .hero-description {
+        font-size: 19px;
+        max-width: 670px;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: auto;
+        min-width: 220px;
+    }
+
+    .features {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 900px;
+        gap: 14px;
+    }
+
+    .feature-card h3 {
+        font-size: 15px;
+    }
+
+    .feature-card p {
+        font-size: 12px;
+    }
+}
         @media (max-width: 1100px) {
 
             .nav-links {
@@ -920,11 +955,11 @@
     .hero {
         background-size: contain;
         background-position: center top;
-        background-repeat: repeat-y;
+       background-repeat: no-repeat;
         background-color: #fdecef;
     }
 
-}
+
 
             .logo {
 
